@@ -13,7 +13,9 @@
 -----------------------
 
 ** what i ran to apply this **
-
+# the command number:
+ 1- 
+ $ git blame 02-randomTextFileToTestCommands.md
 
 -----------------------
 
