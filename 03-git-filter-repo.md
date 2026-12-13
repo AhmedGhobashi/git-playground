@@ -3,12 +3,18 @@
 -----------------------
 
 ** what it does **
-
+rewriting the history safely
 
 -----------------------
 
 ** when i would use it **
+removing sensitive data from the history...
+rewrite a commit message or author
+cleanup repo structure
 
+
+# why that is dangerous on a shared repo?
+because it changes the commits hashes.
 
 -----------------------
 
@@ -18,6 +24,9 @@
  $ git log --all -- folderSecret/secret.txt
  
  2-
+ $ git log --all -- git-playgroud/folderSecret/secret.txt
+ [note.. i used this command in the clone...]
+
 
 -----------------------
 
@@ -29,6 +38,9 @@ Author: AhmedGhobashi <ahmed.osamaa200000@gmail.com>
 Date:   Sun Dec 13 02:34:16 2026 +0200
 
     a file with a deleted history sadly
+
+2-
+
 
 
 -----------------------
